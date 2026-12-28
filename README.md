@@ -22,6 +22,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Problem | Description |
 |---|---|
 | [Implement Dot Product](https://www.tensortonic.com/problems/dot-product?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement the dot product of equal-length numeric vectors by summing element-wise products without library shortcuts. |
+| [Exponential Moving Average](https://www.tensortonic.com/problems/exponential-moving-average?utm_source=github&utm_medium=community&utm_campaign=solutions) | Calculate an exponential moving average across a time series using the configured smoothing factor. |
 | [Implement Gradient Descent for a 1D Quadratic](https://www.tensortonic.com/problems/gradient-descent-quadratic?utm_source=github&utm_medium=community&utm_campaign=solutions) | Optimize a one-dimensional quadratic with iterative gradient descent and return the parameter trajectory. |
 | [Simple Moving Average](https://www.tensortonic.com/problems/simple-moving-average?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute the simple moving average over complete fixed-size windows of a numeric time series. |
 
